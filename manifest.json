@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "SmartLab Team – Quản lý phòng máy",
+  "short_name": "SmartLab Team",
+  "description": "Quản lý thiết bị và báo cáo sự cố phòng máy – Khoa Công nghệ thông tin, Trường Cao đẳng Tây Ninh.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5F7",
+  "theme_color": "#122e40",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
